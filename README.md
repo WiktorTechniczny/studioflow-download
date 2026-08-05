@@ -12,7 +12,8 @@ projects, batch processing and exported audio files into one focused workspace.
 - An immediate in-app notification when a new version is available.
 - Newly generated audio starts playing automatically.
 - Audio filenames stay synchronized before and after saving.
-- Generation settings and the last recording name persist across restarts and updates.`n- STS saves the final audio with the correct extension when TTS input is MP3 and STS output is WAV.
+- Generation settings and the last recording name persist across restarts and updates.
+- STS saves the final audio with the correct extension when TTS input is MP3 and STS output is WAV.
 
 [Download StudioFlow 0.3.2](https://github.com/WiktorTechniczny/studioflow-download/releases/tag/v0.3.2)
 
