@@ -6,6 +6,16 @@ projects, batch processing and exported audio files into one focused workspace.
 
 **Current version: 0.3.1**
 
+## What's new in 0.3.1
+
+- Automatic update checks when StudioFlow starts and every 15 minutes.
+- An immediate in-app notification when a new version is available.
+- Newly generated audio starts playing automatically.
+- Audio filenames stay synchronized before and after saving.
+- Generation settings and the last recording name persist across restarts and updates.
+
+[Download StudioFlow 0.3.1](https://github.com/WiktorTechniczny/studioflow-download/releases/tag/v0.3.1)
+
 ## Download
 
 Download the newest Windows installer from the
