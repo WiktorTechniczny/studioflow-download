@@ -4,7 +4,7 @@ StudioFlow is a Windows desktop application for managing professional voice
 production workflows with the ElevenLabs API. It brings voice generation,
 projects, batch processing and exported audio files into one focused workspace.
 
-**Current version: 0.2.99**
+**Current version: 0.3.0**
 
 ## Download
 
@@ -49,6 +49,7 @@ service.
 
 This repository distributes the public Windows installer and release notes.
 The production source code is not published here.
+
 
 
 
