@@ -2,16 +2,16 @@
 
 StudioFlow is a Windows desktop application for managing professional voice production workflows with the ElevenLabs API. It brings voice generation, projects, batch processing and exported audio files into one focused workspace.
 
-**Current version: 0.3.6**
+**Current version: 0.3.7**
 
-## What's new in 0.3.6
+## What's new in 0.3.7
 
-- Fixed an incorrectly escaped filename regex that renamed a valid WAV result to `.mp3`.
-- The app now detects the real RIFF/WAVE header before saving and enforces the `.wav` extension.
-- TTS intermediate format and STS final export format are clearly separated in settings.
-- With STS enabled, only the STS format determines the final exported file.
+- The Settings button now sits directly before Save in the audio action row.
+- The extra side rail and detached panel arrows have been removed.
+- The settings panel animates horizontally on wide screens and vertically in narrow windows.
+- The collapsed state persists and hidden controls are removed from keyboard navigation.
 
-[Download StudioFlow 0.3.6](https://github.com/WiktorTechniczny/studioflow-download/releases/tag/v0.3.6)
+[Download StudioFlow 0.3.7](https://github.com/WiktorTechniczny/studioflow-download/releases/tag/v0.3.7)
 ## Download
 
 Download the newest Windows installer from the [Releases page](https://github.com/WiktorTechniczny/studioflow-download/releases/latest).
